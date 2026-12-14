@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 650px)" srcset="./assets/mobile-scan.svg">
-  <img src="./assets/profile-scan.svg" width="100%" alt="Lelouch vi Britannia ASCII art — Ekrem Tezcan Sarıdağ | Frontend Developer | github.com/EkremTezcanSaridag">
+  <img src="./assets/profile-scan.svg" width="100%" alt="Gaara ASCII art — Ekrem Tezcan Sarıdağ | Frontend Developer | github.com/EkremTezcanSaridag">
 </picture>
 
 <p align="center">
