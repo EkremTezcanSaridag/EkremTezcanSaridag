@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1068" height="542" viewBox="0 0 1068 542" font-family="Consolas, DejaVu Sans Mono, monospace" font-size="17" fill="#fff5f5">
+<title>Ekrem Tezcan Sarıdağ • @EkremTezcanSaridag</title>
+<defs>
+<linearGradient id="ink" gradientUnits="userSpaceOnUse" x2="0" y2="482"><animateTransform attributeName="gradientTransform" type="translate" values="0 -65;0 65;0 -65" dur="7s" repeatCount="indefinite"/><stop stop-color="#ff4d4d"/><stop offset=".52" stop-color="#f97316"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<linearGradient id="name"><stop stop-color="#ff4d4d"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<linearGradient id="bg" x2=".9" y2="1"><stop stop-color="#0a0608"/><stop offset="1" stop-color="#14090c"/></linearGradient>
+<clipPath id="crop"><rect width="432" height="482" rx="14"/></clipPath>
+<clipPath id="terminal"><rect width="584" height="482" rx="14"/></clipPath>
+<clipPath id="who"><rect class="cmd" x="52" y="55" width="60" height="32"/></clipPath>
+<clipPath id="connect"><rect class="connect" x="52" y="356" width="144" height="34"/></clipPath>
+<linearGradient id="light"><stop stop-color="#fde68a" stop-opacity="0"/><stop offset=".5" stop-color="#fde68a" stop-opacity=".105"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></linearGradient>
+<linearGradient id="band" x2="0" y2="1"><stop stop-color="#ff4d4d" stop-opacity="0"/><stop offset=".5" stop-color="#ff4d4d" stop-opacity=".18"/><stop offset="1" stop-color="#ff4d4d" stop-opacity="0"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#f97316" stop-opacity=".1"/><stop offset=".5" stop-color="#fde68a"/><stop offset="1" stop-color="#f97316" stop-opacity=".1"/></linearGradient>
+</defs>
+<style>
+@keyframes blink{50%{opacity:0}}
+@keyframes scan{from{transform:translateY(-38px)}to{transform:translateY(520px)}}
+@keyframes drift{50%{transform:translateY(-5px)}}
+@keyframes reveal{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+@keyframes sweep{0%{transform:translateX(-200px)}73%,100%{transform:translateX(820px)}}
+@keyframes print{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.beam,.shine{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.cursor{animation:blink 1s steps(1) infinite}
+.beam{opacity:1;animation:scan 4.5s ease-in-out infinite alternate}
+.shine{opacity:1;animation:sweep 7s linear 2s infinite backwards}
+.float{animation:drift 6s ease-in-out infinite}
+.row{animation:reveal .35s ease-out backwards}
+.line{animation:reveal .22s ease-out backwards}
+.cmd{transform-origin:52px 0;animation:print .48s steps(6) backwards}
+.connect{transform-origin:52px 0;animation:print 1s steps(14) 2.35s backwards}
+}
+</style>
+<rect width="100%" height="100%" rx="18" fill="url(#bg)"/>
+<g transform="translate(20 30)">
+<rect width="432" height="482" fill="#120b0e" stroke="#2d181e" rx="14"/>
+<g clip-path="url(#crop)"><g class="float"><g id="portrait" font-size="5.1" font-family="Consolas,monospace" font-weight="bold"><g fill="url(#ink)">
+<text class="line" style="animation-delay:0.000s" y="22.00" x="14" xml:space="preserve">.::::....:--::::::::::.....:=..:--:.........:****::::::......... -*x= .......... =**x#%%%%%%%%%%%%%%x**= .........::..........:::::.</text>
+<text class="line" style="animation-delay:0.014s" y="26.81" x="14" xml:space="preserve">.::::...::-:::::::.::......+=..:-:..........+x**+:--::..........:***- ......... -**x%%%%%%%%%%%%%%%%%x**- ....... ::...........::::.</text>
+<text class="line" style="animation-delay:0.028s" y="31.62" x="14" xml:space="preserve">.:::....::-:::::::.::.....:x-..:-:.........=x***=:-:........ ...+***: ........ :**x%%%%%%%%%%%%%%%%%%#x**- ...... .:............:::.</text>
+<text class="line" style="animation-delay:0.042s" y="36.43" x="14" xml:space="preserve">.::.....::-::::::..:......+x:..::.........:*****=:-:.......... -****......... .**x%%%%%%%%%###%%%%%%%%%x**- .......:..  ........:::.</text>
+<text class="line" style="animation-delay:0.056s" y="41.24" x="14" xml:space="preserve">:::.....:--:::::..::.....-x*:..:..........+*****-::........ ..:*****........ .+*#%%%%%%%%%#=--+#%%%%%%%%x**. ..... :..  ........:::.</text>
+<text class="line" style="animation-delay:0.070s" y="46.05" x="14" xml:space="preserve">::......:--::::...:......*x*.............=x****x-::...........+***x* ........+x#%%%%%%%%%%+:-:-x%%%%%%%%%x*= ..... ...  .........::.</text>
+<text class="line" style="animation-delay:0.084s" y="50.86" x="14" xml:space="preserve">::......:--::::.........-x**............:*****x#-:.......... -x**x%= ...... =x#%%%%%%%%%%*::-+*=+#%%%%%%%%x*: .... ... ..........::.</text>
+<text class="line" style="animation-delay:0.098s" y="55.67" x="14" xml:space="preserve">:.......:--:::..........****............*****x%#::..........:****#%: ..... -x%%%%%%%%%%%*--+#%+::*#xx#%%%%#x+ .... ... ..........::.</text>
+<text class="line" style="animation-delay:0.112s" y="60.48" x="14" xml:space="preserve">........:--:-:.........=x**+...........=x***x#%x:........ ..+***#%#...... -x%%%%%%%%%%#+=*x#%x-=*+-:--x%%%%#*: ... ... ...........:.</text>
+<text class="line" style="animation-delay:0.126s" y="65.29" x="14" xml:space="preserve">........:---:.........:***x*..........:*****#%%x:....... . -x**x%%* .... :x%%%%%%%%%%#+*#+--*+++-:-=-:*%%%%%x= ... ... ...........:.</text>
+<text class="line" style="animation-delay:0.140s" y="70.10" x="14" xml:space="preserve">.... ...----:.........=x**#*..........+****#%%%*..........:***x%%%- ... :x%%%%%%%%%%%x-:=#*-++--+x#%==#%%%%%x+.... ... ...........:.</text>
+<text class="line" style="animation-delay:0.154s" y="74.91" x="14" xml:space="preserve">........---:.........:***#%*.........-x***#%%%%+....... ..+**x%%%#.... .x%%%%%%%%%%%#%+:=x*=-=+=+*##+%%%%%%%#*: .. ... .............</text>
+<text class="line" style="animation-delay:0.168s" y="79.72" x="14" xml:space="preserve">........---:.........+x*#%%*........:****x%%%%%+........ -***#%%%* .. .x%%%%%%%%%%%+-xx==--=*%x=-:x%%%%%%%%%%x- .. ... .............</text>
+<text class="line" style="animation-delay:0.182s" y="84.53" x="14" xml:space="preserve">........---:........:**x%%%*........+x**x%%%%%%=...... ..***#%%%%= . .x%%%%%%%%%%%%=:---+x+--*x+*x%%%%%%%%%%%#+ ..  .  .............</text>
+<text class="line" style="animation-delay:0.196s" y="89.34" x="14" xml:space="preserve">........--:.........+*x#%%%*.......-****#%%%%%%-....... =**x%%%%#.  .x%%%%%%%%%%%%#---+#x#*==*x---*%%%%%%%%%%#*... .. ..............</text>
+<text class="line" style="animation-delay:0.210s" y="94.15" x="14" xml:space="preserve">........--:........:**#%%%%*.......+***#%%%%%%%-.....  -**x%%%%%*  .*%%%%%%%%%%%%%+:-=%*-#x+--:--+#%%%%%%%%%%%*: . .. ..............</text>
+<text class="line" style="animation-delay:0.224s" y="98.96" x="14" xml:space="preserve">........--:........+*#%%%%%x......-x**x%%%%%%%%-  ..  .***#%%%%%-  *%%%%%%%%%%%%%%=-:+*:-x++*x**+++*x%%%%%%%%%x: . .. .......... ...</text>
+<text class="line" style="animation-delay:0.238s" y="103.77" x="14" xml:space="preserve">........-:........-*x%%%%%%#......***x%%%%%%%%%- ...  =x*#%%%%%#. +%%%%%%%%%%%%%%%x-+x:-**::=x+---:-*%%%%%%%%%x- . .  .......... ...</text>
+<text class="line" style="animation-delay:0.252s" y="108.58" x="14" xml:space="preserve">........-:........+x#%%%%%%#.....=x**#%%%%%%%%%- ..  :**x%%%%%%+ +%%%%%%%%%%%%%%%%%#%%*x%=----*+--=#%%%%%%#x%%#= . . ........... ...</text>
+<text class="line" style="animation-delay:0.266s" y="113.39" x="14" xml:space="preserve">........-:.......-*#%%%%%%%#:...:***#%%%%%%%%%%: .. .+*x%%%%%%#.+%%%%%%%%%%%%%%%%%%%%%%%+::-*%%=:-#%##x*+-=x%%#=   . ...........: ..</text>
+<text class="line" style="animation-delay:0.280s" y="118.20" x="14" xml:space="preserve">........::.......+#%%%%%%%%%:...=x*x%%%%%%%%%%%: .  -**#%%%%%%*=%%%%%%%%%%%%%%%%%%%%%%%+:-+==+=---=---::=*#%%%#+.    ......... -: ..</text>
+<text class="line" style="animation-delay:0.294s" y="123.01" x="14" xml:space="preserve">........:.......-x%%%%%%%%%%- .:**x%%%%%%%%%%%%: . .**#%%%%%%%#%%%%%%%%%%%%%%%%%%%%%%%=:+#%%*::-=-----+x%%%%%%%+    .......... +: ..</text>
+<text class="line" style="animation-delay:0.308s" y="127.82" x="14" xml:space="preserve">........:.......+#%%%%%%%%%%= .=x*#%%%%%%%%%%%%-   +*x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#==x%%#+--*#%#####%%%%%%%%%+.  :......... .*. ..</text>
+<text class="line" style="animation-delay:0.322s" y="132.63" x="14" xml:space="preserve">...............-#%%%%%%%%%%%= :**x%%%%%%%%%%%%%-  =xx%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+x%%#*-:+#%%%%%%%%%%%%%%%%%*. .=......... =*. .</text>
+<text class="line" style="animation-delay:0.336s" y="137.44" x="14" xml:space="preserve">:..............*%%%%%%%%%%%%* +x*#%%%%%%%%%%%%%- .#x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+-:+#%%%%%%%%%%%%%%%%%%%x. -+..  ......**...</text>
+<text class="line" style="animation-delay:0.350s" y="142.25" x="14" xml:space="preserve">-.............:#%%%%%%%%%%%%x:#*#%%%%%%%%%%%%%%- +%#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x+==+#%%%%%%%%%%%%%%%%%%%%%x  ++..  .... -x+..</text>
+<text class="line" style="animation-delay:0.364s" y="147.06" x="14" xml:space="preserve">=............ *%%%%%%%%%%%%%#x%x%%%%%%%%%%%%%%%-:%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%##%%%%%%%%%%%%%%%%%%%%%%%%%x -x*.. ......++=  :</text>
+<text class="line" style="animation-delay:0.378s" y="151.87" x="14" xml:space="preserve">+............-#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x:***.. .... :**- .+.</text>
+<text class="line" style="animation-delay:0.392s" y="156.68" x="14" xml:space="preserve">*...........:#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#xx**.  .....+*x- =x.</text>
+<text class="line" style="animation-delay:0.406s" y="161.49" x="14" xml:space="preserve">x...........=%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x**.  ... :***::**:</text>
+<text class="line" style="animation-delay:0.420s" y="166.30" x="14" xml:space="preserve">#:..........*%%%%%#x***x##%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%##%%%%%#**.  ... +***.+*+:</text>
+<text class="line" style="animation-delay:0.434s" y="171.11" x="14" xml:space="preserve">#:..........#%%%%%*      ..:-+*#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x*+=-:.....=%%%#**.  .. :***++**+:</text>
+<text class="line" style="animation-delay:0.448s" y="175.92" x="14" xml:space="preserve">x-.........-%%%%%%x             :=*#%%%%%%%%%%%%%%%%%%%%%%%%##%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x+-.           =%%%#*+. ....+*******=:</text>
+<text class="line" style="animation-delay:0.462s" y="180.73" x="14" xml:space="preserve">%+.........+%%%%%%%:                :+x#%%%%%%%%%%%%%%%%%%%%x*%%%%%%%%%%%%%%%%%%%%%%%%####x+-.               x%%%#*+  .. -********--</text>
+<text class="line" style="animation-delay:0.476s" y="185.54" x="14" xml:space="preserve">%*.........x%%%%%%%+   -x**+=-:        .-+*x###%%%%%%%%%%%%%#+%%%%%%%%%%#%%%%%%%%%%#*****+=--:::....        :%%%%#*+  ...+*******+:-</text>
+<text class="line" style="animation-delay:0.490s" y="190.35" x="14" xml:space="preserve">##:.......:%%%%%%%%%:  :######%#=-:.      .-+*xx##%%%%%%%%%%x+#%%%%%%%%%**#%%%%%%%#+*%####*%%%%%%####xxxxx**xxx*x*+-    -********-:-</text>
+<text class="line" style="animation-delay:0.504s" y="195.16" x="14" xml:space="preserve">*#-.......+%%%%%%%%%x   *@@@%%@@#**+=-.      :=***x#%%%%%%%%*+#%%%%%%%%%x=*x##%%#x+x*#%#%x*%%%%%%%%%%%%%%%%%%%%%%###xx*++*+++++*+.::</text>
+<text class="line" style="animation-delay:0.518s" y="199.97" x="14" xml:space="preserve">#*-.......x%%%%%%%%%%=   x@@@@@%%#xxx*+=-:     .=***+*#%%%%%**#%%%%%%%%%#*=****=: .#x*x#x*#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###xx***+</text>
+<text class="line" style="animation-delay:0.532s" y="204.78" x="14" xml:space="preserve">#%=......:%%%%%%%%%%%%:   x@@@@@%%####xx*+=-:    .+**++x%%%#+#%%%%%%%%%%%#*=*=.    :x#xxx%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.546s" y="209.59" x="14" xml:space="preserve">=%x......-%%%%%%%%%%%%#:   +@@@@@%%%%%@@%%%%%x-    -***+x%%##%%%%%%%%%%%%%%*:  .:::.-+++***xxx#######%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.560s" y="214.40" x="14" xml:space="preserve">:*#:.....*x%%%%%%%%%%%%#:   :#@@@@@%%%%%@@@@@@%x-   -***+x%%%%%%%%%%%%%%%%#=  -######+x##xxx**x****+*++*+****xx##%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.574s" y="219.21" x="14" xml:space="preserve">--#-....-%*%%%%%%%%%%%%%#-    =#@@@@@@@@@@@@@@@@%=   =***++x#%%%%%%%%%%%%#+. -*#%####*%%%%%%%%%%%%%%%%####xx**++++*xx#%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.588s" y="224.02" x="14" xml:space="preserve">--++....+%*#%%%%%%%%%%%%%%*.    -+*xxxxx**+==-:..    =***+*#x#%%%%%%%%%%%**: =#*x###*x%%%%%%%%%%%%%%%%%%%%%%%%%%##x**++**xx##%%%%%%%</text>
+<text class="line" style="animation-delay:0.602s" y="228.83" x="14" xml:space="preserve">---+....*xx#%%%%%%%%%%%%%%%#+:                 ..-=+***++x%%%%%%%%%%%%%%#+**+=*##x**x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#xx**+***xx##</text>
+<text class="line" style="animation-delay:0.616s" y="233.64" x="14" xml:space="preserve">:--:.. -%x+x%%%%%%%%%%%%%%%%%%#*+=-:..:::--==+***x***+*x%%%%%%%%%%%%%%%%+*****=+x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%##xxx*</text>
+<text class="line" style="animation-delay:0.630s" y="238.45" x="14" xml:space="preserve">---:.. *%%**%%%%%%%%%%%%%%%%%####xx*****xxx*****+++*x#%%%%%%%%%%%%%%%%%#+**x#**+=++*x###%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.644s" y="243.26" x="14" xml:space="preserve">:---..:#%%%*#%%%%%%%%%%%%%%%%###xxxx****+++++**xx#%%%%%%%%%%%%%%%%%%%%%x+*#%%#x***+=+++*xxx###%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.658s" y="248.07" x="14" xml:space="preserve">:---: +%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#xx####%%%%%%%%%%%%%%%%%%%%%%%%%%%%**#%%%%%#*****++=++++***xxx####%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.672s" y="252.88" x="14" xml:space="preserve">----: +%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%+x%%%%%%%%x********++=+++++*****xxxx##%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.686s" y="257.69" x="14" xml:space="preserve">---::.:*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+#%%%%%%%%%#x************+++++=+++****x##%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.700s" y="262.50" x="14" xml:space="preserve">--::::::+####xx#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x*%%%%%%%%%%%%x******************+++=+****xx##%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.714s" y="267.31" x="14" xml:space="preserve">--:::::..=******%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*x%%%%%%%%%%%%%#x********************++=++*****xxx##%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.728s" y="272.12" x="14" xml:space="preserve">--:::::...:-==:=#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x#%%%%%%%%%%%%%%%#x********************++=====+*****xxx####%%%</text>
+<text class="line" style="animation-delay:0.742s" y="276.93" x="14" xml:space="preserve">--::::.....    .*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#%%%%%%%%%%%%%%%%%%#***************+=+*xxxx**=:::-==++**++x#%%</text>
+<text class="line" style="animation-delay:0.756s" y="281.74" x="14" xml:space="preserve">-:::::......... =#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#x************++*x%%%%%%%%%#x+==--+**#%%%%</text>
+<text class="line" style="animation-delay:0.770s" y="286.55" x="14" xml:space="preserve">-::::... ........*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#x*********+=**#%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.784s" y="291.36" x="14" xml:space="preserve">-::::........... -#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x********++**#%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.798s" y="296.17" x="14" xml:space="preserve">::::.. ::.........*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x*******++**#%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.812s" y="300.98" x="14" xml:space="preserve">:::.. :=:........ -#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x******+=**x%%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.826s" y="305.79" x="14" xml:space="preserve">::...:==...........+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#*******=+**#%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.840s" y="310.60" x="14" xml:space="preserve">:...-===:.. ...... :x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#*******=+**##%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.854s" y="315.41" x="14" xml:space="preserve">. .-====:.  ....... =#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%********+=++*x*xx#%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.868s" y="320.22" x="14" xml:space="preserve">.:======:. ........ .*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#*******+=*#%%%#xx*xxx######%%%%%%</text>
+<text class="line" style="animation-delay:0.882s" y="325.03" x="14" xml:space="preserve">:=======:  ..... ... -#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#*******=*x%%%%%%%%###xx*xx#%%%%%%</text>
+<text class="line" style="animation-delay:0.896s" y="329.84" x="14" xml:space="preserve">===-==-=:  .....:.....+#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x******=*x%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.910s" y="334.65" x="14" xml:space="preserve">========:  ... .=. .. :x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#******=*x%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.924s" y="339.46" x="14" xml:space="preserve">-----=-=-  ... -=- ... -x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#**x#####xxx#%%%%%%%%%%%%%%%%%%%%%%%%%%#*****--*x%%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.938s" y="344.27" x="14" xml:space="preserve">-------=-  .. :=--......+#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#+++*****+=*#%%%%%%%%%%%%%%%%%%%%%%%%%%%****=::**#%%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.952s" y="349.08" x="14" xml:space="preserve">==------=. . .---=: ... .*#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#*++***++*#%%%%%%%%%%%%%%%%%%%%%%%%%%%#***+.::=x*x%%%%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.966s" y="353.89" x="14" xml:space="preserve">=--------....-=----....  :x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#******x#%%%%%%%%%%%%%%%%%%%%%%%%%%%#***+...-:=**x##%%%%%%%%%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.980s" y="358.70" x="14" xml:space="preserve">--==-----...:======....   =x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#****x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x***-...--:-=++*xxxxx#x#%%%%%%%%%%</text>
+<text class="line" style="animation-delay:0.994s" y="363.51" x="14" xml:space="preserve">-==-=--=: .:=======:..     =x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%###%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x**++=...-----:---=+*****x#%%%%%%%%</text>
+<text class="line" style="animation-delay:1.008s" y="368.32" x="14" xml:space="preserve">-==---==. :========: .  .  .+x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x***=*-...-------------+*x**x%%%%%%%</text>
+<text class="line" style="animation-delay:1.022s" y="373.13" x="14" xml:space="preserve">=======- :========-:... ... .+*#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%x**+=*+....---------------=*x*x#%%%%%</text>
+<text class="line" style="animation-delay:1.036s" y="377.94" x="14" xml:space="preserve">=======.:====---:::::-:  .. .-+*x%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%########%%%%%%%%%%%%%%%%%%%#x**+=**:....-----------------=**x#%%%%</text>
+<text class="line" style="animation-delay:1.050s" y="382.75" x="14" xml:space="preserve">======--==---:::::::::-. ... :=+*x#%%%%%%%%%%%%%%%%%%%%%%%###xxxxx#xx####*+*x#%%%%%%%%%#%#%%#x**+=**-....:-------------------+*x#%%%</text>
+<text class="line" style="animation-delay:1.064s" y="387.56" x="14" xml:space="preserve">======----===:--::::::-: ...  =+=**#%%%%%%%%%%%%%%%%%##xx++*x#%%@@@@%%##xx###xxx%%%%%%%%##%#x**++**=.....--------------------:+*x#%%</text>
+<text class="line" style="animation-delay:1.078s" y="392.37" x="14" xml:space="preserve">===----=+++=::::::::.:.  ..    +*=**x%%%%%%%%%%%%%%%xxx##%###xxxxxxxx###%%%%%%%#%%%%%%###%#***=+**=......----------------------=*x#%</text>
+<text class="line" style="animation-delay:1.092s" y="397.18" x="14" xml:space="preserve">=---=+++++=-::::::-:      .    .+*=+*x#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%########%#***=+**=......:------------------------*x#</text>
+<text class="line" style="animation-delay:1.106s" y="401.99" x="14" xml:space="preserve">-=++++++++-:----::-.            .+*+=**#%%%%%%%%%%%%%%%%%%#xx##########x#%%%############x**+=***-.......:-------------------------+x</text>
+<text class="line" style="animation-delay:1.120s" y="406.80" x="14" xml:space="preserve">+++++++++-:-------:              .=x+=+*x#%%%%%%%%%%%%%%%%##xxxxxxxxxxxx#%#############x**+=***-........---------------------------=</text>
+<text class="line" style="animation-delay:1.134s" y="411.61" x="14" xml:space="preserve">++++++++=:--------.       .        =**=+**#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%#############***=+**+:.........----------------------------</text>
+<text class="line" style="animation-delay:1.148s" y="416.42" x="14" xml:space="preserve">+++++++=--------:-.                 :*x+=**x#%%%%%%%%%%%%%%%%%%%%%%#################x**+=***-..........:----------------------------</text>
+<text class="line" style="animation-delay:1.162s" y="421.23" x="14" xml:space="preserve">+++++++-------::::                   .=**=+**#%%%%%%%%%%%%%%%%%####################***++**=:...........:----------------------------</text>
+<text class="line" style="animation-delay:1.176s" y="426.04" x="14" xml:space="preserve">++++++=-----::::-:                     :+*+=**x#%%%%%%%%%%%%#####################x**+=+*=:.............:----------------------------</text>
+<text class="line" style="animation-delay:1.190s" y="430.85" x="14" xml:space="preserve">++++++------::::-.                       :++=+**#%%%%%%%%#######################***+++=:...............-----------------------------</text>
+<text class="line" style="animation-delay:1.204s" y="435.66" x="14" xml:space="preserve">+++++=:-----:::::.                         :===**x#%%#########################x**+==-..................-----------------------------</text>
+<text class="line" style="animation-delay:1.218s" y="440.47" x="14" xml:space="preserve">+++++-----:::::::                            .::=**x#%######################x***-::....................-----------------------------</text>
+<text class="line" style="animation-delay:1.232s" y="445.28" x="14" xml:space="preserve">++++=-----:::::::                                :+**x####################x***=:......................:-----------------------------</text>
+<text class="line" style="animation-delay:1.246s" y="450.09" x="14" xml:space="preserve">++++=:--:::::::::                                  :+**x################x***=:........................:-----------------------------</text>
+<text class="line" style="animation-delay:1.260s" y="454.90" x="14" xml:space="preserve">++++=:--:::::::::                                    :+***x##########xx***=:..........................:-----------------------------</text>
+<text class="line" style="animation-delay:1.274s" y="459.71" x="14" xml:space="preserve">++++=:-:::::::::.                                      :=+***xxxxxxx***+-.............................------------------------------</text>
+<text class="line" style="animation-delay:1.288s" y="464.52" x="14" xml:space="preserve">++++=:::::::::::.                                        .:=+******++-:...............................------------------------------</text>
+<text class="line" style="animation-delay:1.302s" y="469.33" x="14" xml:space="preserve">+++++-::::::::::.                                      ...  ..::-::..................................:------------------------------</text>
+<text class="line" style="animation-delay:1.316s" y="474.14" x="14" xml:space="preserve">+++++=::::::::::.                                   .................................................:------------------------------</text>
+<text class="line" style="animation-delay:1.330s" y="478.95" x="14" xml:space="preserve">++++++-:::::::::.                                  ..................................................-------------------------------</text>
+</g></g></g>
+<g class="beam"><rect y="-38" width="432" height="76" fill="url(#band)"/><rect y="-.65" width="432" height="1.3" fill="url(#edge)"/></g>
+</g>
+</g>
+<g transform="translate(464 30)">
+<rect width="584" height="482" fill="#120b0e" stroke="#2d181e" rx="14"/>
+<circle cx="24" cy="23" r="5" fill="#ff6058"/><circle cx="41" cy="23" r="5" fill="#ffbd44"/><circle cx="58" cy="23" r="5" fill="#28c840"/>
+<text x="32" y="80" fill="#fbbf24">$</text><text x="52" y="80" fill="#d6b4b4" textLength="60" lengthAdjust="spacingAndGlyphs" clip-path="url(#who)">whoami</text>
+<g class="row" style="animation-delay:0.55s"><text x="32" y="133" font-family="Segoe UI,Arial,sans-serif" font-size="21">Hi 👋 I'm <tspan fill="url(#name)" font-size="31" font-weight="700">Ekrem Tezcan Sarıdağ</tspan></text></g>
+<g class="row" style="animation-delay:1.6s"><text y="201"><tspan x="32" fill="#ff6b6b">~/role</tspan><tspan x="161" fill="#fbbf24">➜</tspan><tspan x="192">Frontend Developer</tspan></text></g>
+<g class="row" style="animation-delay:1.85s"><text y="235"><tspan x="32" fill="#ff6b6b">~/frontend</tspan><tspan x="161" fill="#fbbf24">➜</tspan><tspan x="192">HTML, CSS, JS, jQuery, Bootstrap</tspan></text></g>
+<g class="row" style="animation-delay:2.1s"><text y="269"><tspan x="32" fill="#ff6b6b">~/backend</tspan><tspan x="161" fill="#fbbf24">➜</tspan><tspan x="192">C#, Python</tspan></text></g>
+<g class="row" style="animation-delay:2.35s"><text y="303"><tspan x="32" fill="#ff6b6b">~/tools</tspan><tspan x="161" fill="#fbbf24">➜</tspan><tspan x="192">Git, Linux, Azure, Docker</tspan></text></g>
+<g class="row" style="animation-delay:2.45s"><path d="M32 338H552" stroke="#2d181e"/></g>
+<g class="row" style="animation-delay:2.35s"><text x="32" y="380" fill="#fbbf24">$</text><text x="52" y="380" fill="#d6b4b4" textLength="140" lengthAdjust="spacingAndGlyphs" clip-path="url(#connect)">connect --with</text></g>
+<g class="row" style="animation-delay:3.4s"><circle cx="36" cy="413" r="3.7" fill="#ff4d4d"/><text x="48" y="418" text-decoration="underline">GitHub</text><circle cx="150" cy="413" r="3.7" fill="#f97316"/><text x="162" y="418" text-decoration="underline">Instagram</text><circle cx="287" cy="413" r="3.7" fill="#fbbf24"/><text x="299" y="418" text-decoration="underline">Pinned: YakitRadar, SonicTube</text></g>
+<g class="row" style="animation-delay:3.75s"><text x="32" y="457" fill="#fbbf24">$</text><rect class="cursor" x="52" y="443" width="9" height="17" fill="url(#name)"/></g>
+<g clip-path="url(#terminal)"><g class="shine"><rect width="160" height="482" transform="skewX(-18)" fill="url(#light)"/></g></g>
+</g>
+</svg>
